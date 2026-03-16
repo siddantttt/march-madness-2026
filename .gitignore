@@ -1,0 +1,20 @@
+# Data — never push
+data/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# Mac junk
+.DS_Store
+
+# Output (optional — uncomment if you don't want submissions pushed)
+# output/
